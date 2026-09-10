@@ -1,0 +1,171 @@
+{
+  "diamond": [
+    {
+      "scenario": "(a)",
+      "function": "g=1",
+      "operator": 1.0,
+      "analytical": 1.0,
+      "abs_error": 0.0
+    },
+    {
+      "scenario": "(a)",
+      "function": "g=x",
+      "operator": 2.5,
+      "analytical": 2.5,
+      "abs_error": 0.0
+    },
+    {
+      "scenario": "(a)",
+      "function": "g=i",
+      "operator": 1.0,
+      "analytical": 1.0,
+      "abs_error": 0.0
+    },
+    {
+      "scenario": "(a)",
+      "function": "g=x+i",
+      "operator": 3.5,
+      "analytical": 3.5,
+      "abs_error": 0.0
+    },
+    {
+      "scenario": "(b)",
+      "function": "g=1",
+      "operator": 1.5,
+      "analytical": 1.5,
+      "abs_error": 0.0
+    },
+    {
+      "scenario": "(b)",
+      "function": "g=x",
+      "operator": 1.875,
+      "analytical": 1.875,
+      "abs_error": 0.0
+    },
+    {
+      "scenario": "(b)",
+      "function": "g=i",
+      "operator": 1.875,
+      "analytical": 1.875,
+      "abs_error": 0.0
+    },
+    {
+      "scenario": "(b)",
+      "function": "g=x+i",
+      "operator": 3.75,
+      "analytical": 3.75,
+      "abs_error": 0.0
+    },
+    {
+      "scenario": "(c)",
+      "function": "g=1",
+      "operator": 3.0,
+      "analytical": 3.0,
+      "abs_error": 0.0
+    },
+    {
+      "scenario": "(c)",
+      "function": "g=x",
+      "operator": 4.5,
+      "analytical": 4.5,
+      "abs_error": 0.0
+    },
+    {
+      "scenario": "(c)",
+      "function": "g=i",
+      "operator": 2.5,
+      "analytical": 2.5,
+      "abs_error": 0.0
+    },
+    {
+      "scenario": "(c)",
+      "function": "g=x+i",
+      "operator": 7.0,
+      "analytical": 7.0,
+      "abs_error": 0.0
+    }
+  ],
+  "box": [
+    {
+      "scenario": "(c)",
+      "function": "g=1",
+      "operator": 1.0,
+      "analytical": 1.0,
+      "abs_error": 0.0
+    },
+    {
+      "scenario": "(c)",
+      "function": "g=x",
+      "operator": 0.5,
+      "analytical": 0.5,
+      "abs_error": 0.0
+    },
+    {
+      "scenario": "(c)",
+      "function": "g=i",
+      "operator": 0.5,
+      "analytical": 0.5,
+      "abs_error": 0.0
+    },
+    {
+      "scenario": "(c)",
+      "function": "g=x+i",
+      "operator": 1.0,
+      "analytical": 1.0,
+      "abs_error": 0.0
+    }
+  ],
+  "finite_difference": [
+    {
+      "scenario": "(a)",
+      "function": "v=x^2+i^2",
+      "finite_diff": -5.0,
+      "line_integral": -5.0,
+      "error": 0.0
+    },
+    {
+      "scenario": "(b)",
+      "function": "v=x^2+i^2",
+      "finite_diff": -7.5,
+      "line_integral": -7.5,
+      "error": 0.0
+    },
+    {
+      "scenario": "(c)",
+      "function": "v=x^2+i^2",
+      "finite_diff": -10.0,
+      "line_integral": -10.0,
+      "error": 0.0
+    },
+    {
+      "scenario": "(a)",
+      "function": "v=exp(x+i)",
+      "finite_diff": -34.51261310995657,
+      "line_integral": -34.51261310995657,
+      "error": 0.0
+    },
+    {
+      "scenario": "(b)",
+      "function": "v=exp(x+i)",
+      "finite_diff": -51.87986820468519,
+      "line_integral": -51.879868204685195,
+      "error": 7.105427357601002e-15
+    },
+    {
+      "scenario": "(c)",
+      "function": "v=exp(x+i)",
+      "finite_diff": -53.598150033144236,
+      "line_integral": -53.59815003314424,
+      "error": 7.105427357601002e-15
+    }
+  ],
+  "additivity": {
+    "x0": 4.0,
+    "i0": 1.0,
+    "d1": 1.0,
+    "d2": 1.5,
+    "sequential": 9.375,
+    "single": 9.375000000000002,
+    "error": 1.7763568394002505e-15
+  }
+}

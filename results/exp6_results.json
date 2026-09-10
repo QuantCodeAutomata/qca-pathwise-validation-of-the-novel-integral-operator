@@ -1,0 +1,229 @@
+{
+  "coordinate_checks": [
+    {
+      "x": 3.0,
+      "i": 1.0,
+      "y": -3.0,
+      "s": -1.0,
+      "x_rec": 3.0,
+      "i_rec": 1.0,
+      "error": 0.0
+    },
+    {
+      "x": 2.0,
+      "i": 2.0,
+      "y": -2.0,
+      "s": -2.0,
+      "x_rec": 2.0,
+      "i_rec": 2.0,
+      "error": 0.0
+    },
+    {
+      "x": 1.5,
+      "i": 0.5,
+      "y": -1.5,
+      "s": -0.5,
+      "x_rec": 1.5,
+      "i_rec": 0.5,
+      "error": 0.0
+    },
+    {
+      "x": 0.0,
+      "i": 0.0,
+      "y": -0.0,
+      "s": -0.0,
+      "x_rec": 0.0,
+      "i_rec": 0.0,
+      "error": 0.0
+    }
+  ],
+  "equivalence_checks": [
+    {
+      "scenario": "(a)",
+      "g": "g=1",
+      "inf_value": 1.0,
+      "sup_value": 1.0,
+      "error": 0.0,
+      "passed": true
+    },
+    {
+      "scenario": "(a)",
+      "g": "g=x",
+      "inf_value": 2.5,
+      "sup_value": 2.5,
+      "error": 0.0,
+      "passed": true
+    },
+    {
+      "scenario": "(a)",
+      "g": "g=i",
+      "inf_value": 1.0,
+      "sup_value": 1.0,
+      "error": 0.0,
+      "passed": true
+    },
+    {
+      "scenario": "(a)",
+      "g": "g=x+i",
+      "inf_value": 3.5,
+      "sup_value": 3.5,
+      "error": 0.0,
+      "passed": true
+    },
+    {
+      "scenario": "(a)",
+      "g": "g=x*i",
+      "inf_value": 2.5,
+      "sup_value": 2.5,
+      "error": 0.0,
+      "passed": true
+    },
+    {
+      "scenario": "(b)",
+      "g": "g=1",
+      "inf_value": 1.5,
+      "sup_value": 1.5,
+      "error": 0.0,
+      "passed": true
+    },
+    {
+      "scenario": "(b)",
+      "g": "g=x",
+      "inf_value": 1.875,
+      "sup_value": 1.875,
+      "error": 0.0,
+      "passed": true
+    },
+    {
+      "scenario": "(b)",
+      "g": "g=i",
+      "inf_value": 1.875,
+      "sup_value": 1.875,
+      "error": 0.0,
+      "passed": true
+    },
+    {
+      "scenario": "(b)",
+      "g": "g=x+i",
+      "inf_value": 3.75,
+      "sup_value": 3.75,
+      "error": 0.0,
+      "passed": true
+    },
+    {
+      "scenario": "(b)",
+      "g": "g=x*i",
+      "inf_value": 2.6250000000000004,
+      "sup_value": 2.6250000000000004,
+      "error": 0.0,
+      "passed": true
+    },
+    {
+      "scenario": "(c)",
+      "g": "g=1",
+      "inf_value": 3.0,
+      "sup_value": 3.0,
+      "error": 0.0,
+      "passed": true
+    },
+    {
+      "scenario": "(c)",
+      "g": "g=x",
+      "inf_value": 4.5,
+      "sup_value": 4.5,
+      "error": 0.0,
+      "passed": true
+    },
+    {
+      "scenario": "(c)",
+      "g": "g=i",
+      "inf_value": 2.5,
+      "sup_value": 2.5,
+      "error": 0.0,
+      "passed": true
+    },
+    {
+      "scenario": "(c)",
+      "g": "g=x+i",
+      "inf_value": 7.0,
+      "sup_value": 7.0,
+      "error": 0.0,
+      "passed": true
+    },
+    {
+      "scenario": "(c)",
+      "g": "g=x*i",
+      "inf_value": 4.333333333333333,
+      "sup_value": 4.333333333333333,
+      "error": 0.0,
+      "passed": true
+    }
+  ],
+  "geometry_checks": [
+    {
+      "scenario": "(a)",
+      "inf_pre": [
+        3.0,
+        1.0
+      ],
+      "inf_post": [
+        2.0,
+        1.0
+      ],
+      "sup_pre": [
+        -3.0,
+        -1.0
+      ],
+      "sup_post": [
+        -2.0,
+        -1.0
+      ],
+      "scenario_match": true
+    },
+    {
+      "scenario": "(b)",
+      "inf_pre": [
+        2.0,
+        2.0
+      ],
+      "inf_post": [
+        0.5,
+        0.5
+      ],
+      "sup_pre": [
+        -2.0,
+        -2.0
+      ],
+      "sup_post": [
+        -0.5,
+        -0.5
+      ],
+      "scenario_match": true
+    },
+    {
+      "scenario": "(c)",
+      "inf_pre": [
+        3.0,
+        1.0
+      ],
+      "inf_post": [
+        0.0,
+        0.0
+      ],
+      "sup_pre": [
+        -3.0,
+        -1.0
+      ],
+      "sup_post": [
+        -0.0,
+        -0.0
+      ],
+      "scenario_match": true
+    }
+  ],
+  "summary": {
+    "n_tests": 15,
+    "n_failures": 0,
+    "max_error": 0.0
+  }
+}
